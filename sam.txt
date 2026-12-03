@@ -1,0 +1,2 @@
+this is my sample text file 
+ i just started to learn git and github 
