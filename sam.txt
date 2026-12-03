@@ -1,2 +1,7 @@
 this is my sample text file 
- i just started to learn git and github 
+ i just started to learn git and github
+ now i open this file using vi befor nano 
+ i created using touch 
+ i see by cat
+ fir directory by mkdir
+ 
