@@ -5,3 +5,4 @@ this is my sample text file
  i see by cat
  fir directory by mkdir
  
+ Now here im using stash command cahnge the untrackked file

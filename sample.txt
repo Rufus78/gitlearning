@@ -16,3 +16,4 @@ sam test
 
 
 
+ Now here im using stash command cahnge the untrackked file
